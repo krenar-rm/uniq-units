@@ -3,7 +3,7 @@
   "description": "Уникализирует объекты по набору полей",
   "type": "project",
   "require-dev": {
-    "phpunit/phpunit": "^6.5"
+    "phpunit/phpunit": "^8.5"
   },
   "authors": [
     {
